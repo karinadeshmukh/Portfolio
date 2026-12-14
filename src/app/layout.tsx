@@ -4,21 +4,18 @@ import { PROJECTS, SITE_CONFIG, SKILL_GROUPS } from "@/data/portfolio";
 import "./globals.css";
 
 const serifFont = Fraunces({
-  weight: ["500", "600", "700"],
   subsets: ["latin"],
   variable: "--font-serif",
   display: "swap",
 });
 
 const sansFont = Plus_Jakarta_Sans({
-  weight: ["400", "500", "600", "700"],
   subsets: ["latin"],
   variable: "--font-sans",
   display: "swap",
 });
 
 const monoFont = JetBrains_Mono({
-  weight: ["400", "500", "600"],
   subsets: ["latin"],
   variable: "--font-mono",
   display: "swap",
