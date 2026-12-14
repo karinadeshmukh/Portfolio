@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --paper: #f7f6f2;
+    --paper-card: #ffffff;
+    --ink: #18181b;
+    --ink-muted: #52525b;
+    --highlight-pink: #f9c8e4;
+    --highlight-lime: #d8fa7f;
+    --highlight-yellow: #fde68a;
+    --accent-blue: #2f6bff;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--paper);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: var(--font-sans), system-ui, sans-serif;
+    background-color: var(--paper);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono), monospace;
+}
+
+/* Subtle graph-paper grid inspired by editorial notebook / Daisy UI */
+.paper-grid {
+  background-color: #f7f6f2;
+  background-image:
+    linear-gradient(to right, rgba(24, 24, 27, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 24, 27, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Crisp tactile paper card */
+.tactile-card {
+  background-color: #ffffff;
+  border: 1.5px solid #18181b;
+  box-shadow: 3px 3px 0px #18181b;
+}
+
+.tactile-card-soft {
+  background-color: #ffffff;
+  border: 1.5px solid #e4e4e7;
+  box-shadow: 0 4px 20px -6px rgba(24, 24, 27, 0.06);
+}
+
+.tactile-btn {
+  border: 1.5px solid #18181b;
+  box-shadow: 2px 2px 0px #18181b;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tactile-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px #18181b;
+}
+
+.tactile-btn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #18181b;
+}
+
+/* Postage stamp / scalloped frame effect */
+.stamp-frame {
+  background-color: #fde047;
+  border: 1.5px solid #18181b;
+  box-shadow: 4px 4px 0px #18181b;
+}
